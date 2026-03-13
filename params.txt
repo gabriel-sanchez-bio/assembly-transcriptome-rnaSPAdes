@@ -1,0 +1,67 @@
+Command line: /home/gabrielsanchezgarcia/miniconda3/envs/spades/bin/rnaspades.py	--pe1-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta1_S56_R1_001.fastq.gz	--pe1-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta1_S56_R2_001.fastq.gz	--pe2-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta3_S57_R1_001.fastq.gz	--pe2-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta3_S57_R2_001.fastq.gz	--pe3-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta1_S58_R1_001.fastq.gz	--pe3-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta1_S58_R2_001.fastq.gz	--pe4-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta3_S59_R1_001.fastq.gz	--pe4-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta3_S59_R2_001.fastq.gz	--pe5-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta1_S60_R1_001.fastq.gz	--pe5-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta1_S60_R2_001.fastq.gz	--pe6-1	/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta3_S61_R1_001.fastq.gz	--pe6-2	/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta3_S61_R2_001.fastq.gz	-t	7	-m	28	-o	/home/gabrielsanchezgarcia/Documentos/b/rnaspades	
+
+System information:
+  SPAdes version: 4.2.0
+  Python version: 3.14.3
+  OS: Linux-6.8.0-101-generic-x86_64-with-glibc2.35
+
+Output dir: /home/gabrielsanchezgarcia/Documentos/b/rnaspades
+Debug mode is turned OFF
+
+Dataset parameters:
+  RNA-seq mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta1_S56_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta1_S56_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+    Library number: 2, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta3_S57_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo2Probeta3_S57_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+    Library number: 3, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta1_S58_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta1_S58_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+    Library number: 4, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta3_S59_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo4Probeta3_S59_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+    Library number: 5, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta1_S60_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta1_S60_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+    Library number: 6, library type: paired-end
+      orientation: fr
+      left reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta3_S61_R1_001.fastq.gz']
+      right reads: ['/home/gabrielsanchezgarcia/Documentos/b/Tiempo6Probeta3_S61_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Assembly parameters:
+  k: automatic selection based on read length
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /home/gabrielsanchezgarcia/Documentos/b/rnaspades/tmp
+  Threads: 7
+  Memory limit (in Gb): 28
+
